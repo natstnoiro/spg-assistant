@@ -82,11 +82,11 @@
   }
  ],
  "patch": {
-  "version": "v25.14",
-  "notes": "更新器 v2：清单 raw -> GitHub API -> jsDelivr 三级重试；补丁包 sha256 不对自动换源（防 CDN 旧缓存）；每次尝试写 _update_log.txt。补丁 URL 改钉 commit，不再受 jsDelivr @main 缓存影响",
-  "size": 436427,
-  "sha256": "5a8bd0229a114d9a616f675d4d0421220c6807fc9c44b770abcac1c7f27800e6",
-  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@2b71e1c6ccebcad0da2fbaac7fe01c8793bfc57e/patch/latest.zip?v=v25.14",
-  "commit": "2b71e1c6ccebcad0da2fbaac7fe01c8793bfc57e"
+  "version": "v25.15",
+  "notes": "本季数据更新：敌人456(+143，含×factor战场值)、干员146、盟约26、装备70、策略61；修复wiki子页解析与写盘防护",
+  "size": 435170,
+  "sha256": "6a9d6fecf0aabfbee59b5d7f60bc947f55d658414459db95f9181f01abc93e4f",
+  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@18ae17969ec60294304a36340e2b47585ddd281a/patch/latest.zip?v=v25.15",
+  "commit": "18ae17969ec60294304a36340e2b47585ddd281a"
  }
 }
