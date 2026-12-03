@@ -82,11 +82,11 @@
   }
  ],
  "patch": {
-  "version": "v25.16",
-  "notes": "评分参数落地：后期叠层权重0.30→0.38、战斗权重0.40→0.30、伤害盟约加分随回合放大(0.8/1.0/1.35)、装备按每金币增伤评分；新增敌方回合缩放/盟约明细/干员扩展/装备两档/驻防数据",
-  "size": 478099,
-  "sha256": "45cd224bcfbc2e6e75ea42b4573853eb41ebdc274dffb0411fb3e05f8e8b35d9",
-  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@b93eb6d094fad96267bbb7d8e93ec07bacdd5e9d/patch/latest.zip?v=v25.16",
-  "commit": "b93eb6d094fad96267bbb7d8e93ec07bacdd5e9d"
+  "version": "v25.17",
+  "notes": "安全加固：更新包解压前做条目白名单与路径校验（防 zip slip、防挟带 exe/bat），同时包含 v25.16 的评分参数调整",
+  "size": 479025,
+  "sha256": "59ee943029099fe9572f248230848bcc4dfbcad38754562f647f2b5d997d715b",
+  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@60cb438c5d5cb8f7e666c08694630f76d991d41f/patch/latest.zip?v=v25.17",
+  "commit": "60cb438c5d5cb8f7e666c08694630f76d991d41f"
  }
 }
