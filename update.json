@@ -82,11 +82,11 @@
   }
  ],
  "patch": {
-  "version": "v25.22",
-  "notes": "盟约分类改用真实指标派生（dmg+aspd 共 12 个），独行等上限型盟约加「≥2 人失效」负约束，攻速类盟约回退固定分",
-  "size": 502023,
-  "sha256": "6cb98b4ad55187196f1bc6155387ce16ea259769f70ea5a1095c43741e97e345",
-  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@2a8941d88bd202ac1f11aab750cfc188c7b372d8/patch/latest.zip?v=v25.22",
-  "commit": "2a8941d88bd202ac1f11aab750cfc188c7b372d8"
+  "version": "v25.23",
+  "notes": "吃层型干员反解：从特性文本提取「每叠加N层 +X%」12 人（艾丽妮/蓝毒/瑰盐/斥罪/真言/蕾缪安/贝洛内/维伊/艾雅法拉/怒潮凛冬/哈洛德/逻各斯），stack 维度用当前层数下的实际增量替代 0.35 保底",
+  "size": 503064,
+  "sha256": "661d5e08631b0d2ab1f1bd2c46f60aafedf1d30df476dd95bc0c974fe80688f9",
+  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@e7536abdd79562614f867e62e96f31dcd39b6d43/patch/latest.zip?v=v25.23",
+  "commit": "e7536abdd79562614f867e62e96f31dcd39b6d43"
  }
 }
