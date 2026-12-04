@@ -82,11 +82,11 @@
   }
  ],
  "patch": {
-  "version": "v25.21",
-  "notes": "公式补穿透与奥术附加：damage_mult 两条伤害路径（物理/奥术附加）+ 敌人分档（轻甲300/中位900/重甲2100/超防3000），伤害盟约加分改为体系强度口径",
-  "size": 501508,
-  "sha256": "5b9f8b5da9da4502b0c38b11c49db42575b787bfe8395e0a7e6a88f2d999526d",
-  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@0cc923a13de7d993daec4d4134b82c06491979df/patch/latest.zip?v=v25.21",
-  "commit": "0cc923a13de7d993daec4d4134b82c06491979df"
+  "version": "v25.22",
+  "notes": "盟约分类改用真实指标派生（dmg+aspd 共 12 个），独行等上限型盟约加「≥2 人失效」负约束，攻速类盟约回退固定分",
+  "size": 502023,
+  "sha256": "6cb98b4ad55187196f1bc6155387ce16ea259769f70ea5a1095c43741e97e345",
+  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@2a8941d88bd202ac1f11aab750cfc188c7b372d8/patch/latest.zip?v=v25.22",
+  "commit": "2a8941d88bd202ac1f11aab750cfc188c7b372d8"
  }
 }
