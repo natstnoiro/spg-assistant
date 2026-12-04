@@ -82,11 +82,11 @@
   }
  ],
  "patch": {
-  "version": "v25.18",
-  "notes": "吸纳上游 act3autochess-v3.1.1：驻防 334→360、新增入门协议模式、后兽 BOSS、26 盟约数值参数（bond_numeric，与 Wiki 公式互证）",
-  "size": 495622,
-  "sha256": "69918419de3931a47017bb18e71b992bd3aee55b9a08ead96ff9b1933b4d7498",
-  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@e9f2c0d7d3ad95d6fc4e51e486f0eaf48cd2c987/patch/latest.zip?v=v25.18",
-  "commit": "e9f2c0d7d3ad95d6fc4e51e486f0eaf48cd2c987"
+  "version": "v25.19",
+  "notes": "接入叠层公式：新增 spg_formula（按 bond_numeric 真实 base+perStack 算边际收益），SPG_FORMULA=1 时叠层分与伤害盟约加分改为公式驱动；默认关，旧行为不变",
+  "size": 500320,
+  "sha256": "1e11f46133edd889363dea54295bbe8bcfb32f5fc58772f8addf9d12c353fae3",
+  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@08df188f5d14636e8ba0d3d982292964b70e5b27/patch/latest.zip?v=v25.19",
+  "commit": "08df188f5d14636e8ba0d3d982292964b70e5b27"
  }
 }
