@@ -82,11 +82,11 @@
   }
  ],
  "patch": {
-  "version": "v25.17",
-  "notes": "安全加固：更新包解压前做条目白名单与路径校验（防 zip slip、防挟带 exe/bat），同时包含 v25.16 的评分参数调整",
-  "size": 479025,
-  "sha256": "59ee943029099fe9572f248230848bcc4dfbcad38754562f647f2b5d997d715b",
-  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@60cb438c5d5cb8f7e666c08694630f76d991d41f/patch/latest.zip?v=v25.17",
-  "commit": "60cb438c5d5cb8f7e666c08694630f76d991d41f"
+  "version": "v25.18",
+  "notes": "吸纳上游 act3autochess-v3.1.1：驻防 334→360、新增入门协议模式、后兽 BOSS、26 盟约数值参数（bond_numeric，与 Wiki 公式互证）",
+  "size": 495622,
+  "sha256": "69918419de3931a47017bb18e71b992bd3aee55b9a08ead96ff9b1933b4d7498",
+  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@e9f2c0d7d3ad95d6fc4e51e486f0eaf48cd2c987/patch/latest.zip?v=v25.18",
+  "commit": "e9f2c0d7d3ad95d6fc4e51e486f0eaf48cd2c987"
  }
 }
