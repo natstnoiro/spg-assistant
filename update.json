@@ -82,11 +82,11 @@
   }
  ],
  "patch": {
-  "version": "v25.20",
-  "notes": "推荐改为公式驱动（默认开）：叠层分改用 bond_numeric 真实 perStack 的剩余回合累计边际收益，伤害盟约加分改用实际伤害倍率增量；SPG_LEGACY_SCORE=1 可回退旧攻略权重",
-  "size": 500374,
-  "sha256": "de5615274b68e5de962f933f361ec05314293daebbeda0b758391f5a623778be",
-  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@6a2808327c8cf6e5613ec93d102f8cd3c1bc6303/patch/latest.zip?v=v25.20",
-  "commit": "6a2808327c8cf6e5613ec93d102f8cd3c1bc6303"
+  "version": "v25.21",
+  "notes": "公式补穿透与奥术附加：damage_mult 两条伤害路径（物理/奥术附加）+ 敌人分档（轻甲300/中位900/重甲2100/超防3000），伤害盟约加分改为体系强度口径",
+  "size": 501508,
+  "sha256": "5b9f8b5da9da4502b0c38b11c49db42575b787bfe8395e0a7e6a88f2d999526d",
+  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@0cc923a13de7d993daec4d4134b82c06491979df/patch/latest.zip?v=v25.21",
+  "commit": "0cc923a13de7d993daec4d4134b82c06491979df"
  }
 }
