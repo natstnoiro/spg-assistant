@@ -82,11 +82,11 @@
   }
  ],
  "patch": {
-  "version": "v25.19",
-  "notes": "接入叠层公式：新增 spg_formula（按 bond_numeric 真实 base+perStack 算边际收益），SPG_FORMULA=1 时叠层分与伤害盟约加分改为公式驱动；默认关，旧行为不变",
-  "size": 500320,
-  "sha256": "1e11f46133edd889363dea54295bbe8bcfb32f5fc58772f8addf9d12c353fae3",
-  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@08df188f5d14636e8ba0d3d982292964b70e5b27/patch/latest.zip?v=v25.19",
-  "commit": "08df188f5d14636e8ba0d3d982292964b70e5b27"
+  "version": "v25.20",
+  "notes": "推荐改为公式驱动（默认开）：叠层分改用 bond_numeric 真实 perStack 的剩余回合累计边际收益，伤害盟约加分改用实际伤害倍率增量；SPG_LEGACY_SCORE=1 可回退旧攻略权重",
+  "size": 500374,
+  "sha256": "de5615274b68e5de962f933f361ec05314293daebbeda0b758391f5a623778be",
+  "url": "https://fastly.jsdelivr.net/gh/natstnoiro/spg-assistant@6a2808327c8cf6e5613ec93d102f8cd3c1bc6303/patch/latest.zip?v=v25.20",
+  "commit": "6a2808327c8cf6e5613ec93d102f8cd3c1bc6303"
  }
 }
